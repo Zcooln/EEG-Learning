@@ -1,2 +1,2 @@
 # EEG-Learning
-Learn  how to analyze EEG Data
+Learn to analyze EEG Data
